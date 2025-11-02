@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>NoctiRead</title>
+  </head>
+  <body>
+    <div class="container">
+      <h3>NoctiRead</h3>
+      <label class="row"
+        ><input id="toggle" type="checkbox" /> Enable dark for this PDF</label
+      >
+      <button id="saveOrigin">Save preference for this site</button>
+      <hr />
+      <label class="row"
+        ><input id="globalToggle" type="checkbox" /> Global auto-enable</label
+      >
+      <p class="hint">
+        Tip: enable "Allow access to file URLs" on the extensions page to apply
+        to local PDFs.
+      </p>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
