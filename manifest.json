@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "NoctiRead — Dark PDF Reader",
+  "version": "0.1.0",
+  "description": "Apply a comfortable dark theme to PDFs opened in Chrome.",
+  "author": "Vitthal Ganesh Shivne",
+  "permissions": ["storage", "scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*/*.pdf", "file:///*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
